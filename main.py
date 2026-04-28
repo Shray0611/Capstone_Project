@@ -40,6 +40,8 @@ def run_lead_crawler():
 
     # 2. Setup Loop Variables
     all_leads = []
+    kg_entities = {} # use dict for deduplication by id
+    kg_relationships = []
     visited_lead_urls = set()
     graph_app = create_scraper_graph()
     
@@ -92,13 +94,23 @@ def run_lead_crawler():
                     print(f"  [AI Extract] Analyzing: {res['url']}")
                     extracted_data = extract_leads_from_text(res.get("full_text", ""), user_intent)
                     
-                    if extracted_data and "leads" in extracted_data:
-                        for lead in extracted_data["leads"]:
-                            # Simple deduplication by company name
-                            name_key = lead.get("company_name", "").lower().strip()
-                            if name_key and name_key not in [l.get("company_name", "").lower().strip() for l in all_leads]:
-                                lead["source_url"] = res['url']
-                                all_leads.append(lead)
+                    if extracted_data:
+                        if "leads" in extracted_data:
+                            for lead in extracted_data["leads"]:
+                                # Simple deduplication by company name
+                                name_key = lead.get("company_name", "").lower().strip()
+                                if name_key and name_key not in [l.get("company_name", "").lower().strip() for l in all_leads]:
+                                    lead["source_url"] = res['url']
+                                    all_leads.append(lead)
+                        
+                        if "knowledge_graph" in extracted_data:
+                            kg_data = extracted_data["knowledge_graph"]
+                            for entity in kg_data.get("entities", []):
+                                ent_id = entity.get("id")
+                                if ent_id:
+                                    kg_entities[ent_id] = entity
+                            for rel in kg_data.get("relationships", []):
+                                kg_relationships.append(rel)
                     
                     visited_lead_urls.add(res['url'])
                     
@@ -109,10 +121,17 @@ def run_lead_crawler():
     os.makedirs("data", exist_ok=True)
     with open("data/leads.json", "w", encoding="utf-8") as f:
         json.dump({"total_leads": len(all_leads), "leads": all_leads}, f, indent=4)
+        
+    with open("data/knowledge_graph.json", "w", encoding="utf-8") as f:
+        json.dump({
+            "entities": list(kg_entities.values()),
+            "relationships": kg_relationships
+        }, f, indent=4)
          
     print("\n" + "="*60)
     print(f"FINAL SUCCESS: Discovered {len(all_leads)} Unique B2B Leads!")
-    print(f"📁 Results saved to: data/leads.json")
+    print(f"📁 Leads saved to: data/leads.json")
+    print(f"📁 Knowledge Graph saved to: data/knowledge_graph.json")
     print("="*60)
 
 if __name__ == "__main__":

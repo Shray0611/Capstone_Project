@@ -1,0 +1,196 @@
+{
+    "entities": [
+        {
+            "id": "Lemonade",
+            "label": "Company",
+            "properties": {
+                "name": "Lemonade",
+                "industry": "Insurance",
+                "website": "https://www.lemonade.com/"
+            }
+        },
+        {
+            "id": "Shai Wininger",
+            "label": "Person",
+            "properties": {
+                "name": "Shai Wininger",
+                "role": "CTO"
+            }
+        },
+        {
+            "id": "Hippo",
+            "label": "Company",
+            "properties": {
+                "name": "Hippo",
+                "industry": "Insurance",
+                "website": "https://www.hippo.com/"
+            }
+        },
+        {
+            "id": "Assaf Wand",
+            "label": "Person",
+            "properties": {
+                "name": "Assaf Wand",
+                "role": "CEO"
+            }
+        },
+        {
+            "id": "Kin",
+            "label": "Company",
+            "properties": {
+                "name": "Kin",
+                "industry": "Insurance",
+                "website": "https://www.getkin.com/"
+            }
+        },
+        {
+            "id": "Matt Brezina",
+            "label": "Person",
+            "properties": {
+                "name": "Matt Brezina",
+                "role": "CEO"
+            }
+        },
+        {
+            "id": "YC",
+            "label": "Organization",
+            "properties": {
+                "name": "Y Combinator"
+            }
+        },
+        {
+            "id": "CoverHound",
+            "label": "Company",
+            "properties": {
+                "name": "CoverHound",
+                "industry": "Insurance",
+                "website": "https://www.coverhound.com/"
+            }
+        },
+        {
+            "id": "PolicyGenius",
+            "label": "Company",
+            "properties": {
+                "name": "PolicyGenius",
+                "industry": "Insurance",
+                "website": "https://www.policygenius.com/"
+            }
+        },
+        {
+            "id": "GoHealth",
+            "label": "Company",
+            "properties": {
+                "name": "GoHealth",
+                "industry": "Insurance",
+                "website": "https://www.gohealth.com/"
+            }
+        },
+        {
+            "id": "Oscar",
+            "label": "Company",
+            "properties": {
+                "name": "Oscar",
+                "industry": "HealthTech",
+                "website": "https://www.hioscar.com/"
+            }
+        },
+        {
+            "id": "Next Insurance",
+            "label": "Company",
+            "properties": {
+                "name": "Next Insurance",
+                "industry": "Insurance",
+                "website": "https://www.nextinsurance.com/"
+            }
+        },
+        {
+            "id": "Metromile",
+            "label": "Company",
+            "properties": {
+                "name": "Metromile",
+                "industry": "Insurance",
+                "website": "https://www.metromile.com/"
+            }
+        },
+        {
+            "id": "Root Insurance",
+            "label": "Company",
+            "properties": {
+                "name": "Root Insurance",
+                "industry": "Insurance",
+                "website": "https://www.rootinsurance.com/"
+            }
+        },
+        {
+            "id": "Prove",
+            "label": "Company",
+            "properties": {
+                "name": "Prove",
+                "industry": "Identity Verification",
+                "website": "https://www.prove.com/"
+            }
+        }
+    ],
+    "relationships": [
+        {
+            "source": "Shai Wininger",
+            "target": "Lemonade",
+            "type": "WORKS_AT"
+        },
+        {
+            "source": "Assaf Wand",
+            "target": "Hippo",
+            "type": "WORKS_AT"
+        },
+        {
+            "source": "Matt Brezina",
+            "target": "Kin",
+            "type": "WORKS_AT"
+        },
+        {
+            "source": "Lemonade",
+            "target": "YC",
+            "type": "Funded_By"
+        },
+        {
+            "source": "Hippo",
+            "target": "YC",
+            "type": "Funded_By"
+        },
+        {
+            "source": "Kin",
+            "target": "YC",
+            "type": "Funded_By"
+        },
+        {
+            "source": "CoverHound",
+            "target": "Insurance",
+            "type": "OPERATES_IN"
+        },
+        {
+            "source": "PolicyGenius",
+            "target": "Insurance",
+            "type": "OPERATES_IN"
+        },
+        {
+            "source": "GoHealth",
+            "target": "Insurance",
+            "type": "OPERATES_IN"
+        },
+        {
+            "source": "Oscar",
+            "target": "HealthTech",
+            "type": "OPERATES_IN"
+        },
+        {
+            "source": "Lemonade",
+            "target": "Insurance",
+            "type": "OPERATES_IN"
+        },
+        {
+            "source": "Next Insurance",
+            "target": "Insurance",
+            "type": "OPERATES_IN"
+        }
+    ]
+}

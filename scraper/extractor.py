@@ -36,19 +36,7 @@ Generic blog authors with no business context.
 Duplicate companies.
 
 EXTRACTION INSTRUCTIONS
-For each valid lead, extract:
-{{
-  "company_name": "",
-  "person_name": "",
-  "role": "",
-  "email": "",
-  "website": "",
-  "location": "",
-  "industry": "",
-  "signals": [],
-  "why_relevant": "",
-  "confidence": "High | Medium"
-}}
+For each valid lead, extract standard lead data PLUS Knowledge Graph entities and relationships.
 
 FIELD RULES
 If data is missing → return null
@@ -67,7 +55,7 @@ Remove duplicates
 Normalize company names
 
 OUTPUT
-Return ONLY valid JSON:
+Return ONLY valid JSON in this exact structure:
 {{
   "leads": [
     {{
@@ -82,7 +70,22 @@ Return ONLY valid JSON:
       "why_relevant": "",
       "confidence": ""
     }}
-  ]
+  ],
+  "knowledge_graph": {{
+    "entities": [
+      {{"id": "unique_company_name", "label": "Company", "properties": {{"name": "", "industry": "", "website": ""}}}},
+      {{"id": "unique_person_name", "label": "Person", "properties": {{"name": "", "role": ""}}}},
+      {{"id": "unique_problem_name", "label": "Problem", "properties": {{"description": ""}}}},
+      {{"id": "unique_tech_name", "label": "Technology", "properties": {{"name": ""}}}},
+      {{"id": "unique_service_name", "label": "Service", "properties": {{"name": ""}}}}
+    ],
+    "relationships": [
+      {{"source": "person_id", "target": "company_id", "type": "WORKS_AT"}},
+      {{"source": "company_id", "target": "problem_id", "type": "HAS_PROBLEM"}},
+      {{"source": "company_id", "target": "tech_id", "type": "USES_TECH"}},
+      {{"source": "company_id", "target": "service_id", "type": "NEEDS_SERVICE"}}
+    ]
+  }}
 }}
 
 NO explanation. NO extra text. ONLY JSON.
