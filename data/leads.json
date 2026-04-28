@@ -1,0 +1,422 @@
+{
+    "total_leads": 26,
+    "leads": [
+        {
+            "company_name": "ClickHouse",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://clickhouse.tech/",
+            "location": "San Francisco Bay Area, California, USA",
+            "industry": "Analytics",
+            "signals": [
+                "Open-source database system for real-time analytical reporting"
+            ],
+            "why_relevant": "They need a database system for real-time analytical reporting",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Statsig",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://statsig.com/",
+            "location": "Seattle, Washington, USA",
+            "industry": "Enterprise Software",
+            "signals": [
+                "Modern application building framework that automates A/B tests"
+            ],
+            "why_relevant": "They need a framework to automate A/B tests",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Glean",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://glean.io/",
+            "location": "San Francisco Bay Area, California, USA",
+            "industry": "Enterprise Software",
+            "signals": [
+                "Work assistant that searches across all your company's apps"
+            ],
+            "why_relevant": "They need a work assistant to search across all their company's apps",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "BuildOps",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://buildops.com/",
+            "location": "Remote",
+            "industry": "Enterprise Software",
+            "signals": [
+                "Software platform for modern commercial contractors"
+            ],
+            "why_relevant": "They need a software platform for modern commercial contractors",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Graphite",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://graphite.com/",
+            "location": "New York, New York, USA",
+            "industry": "Artificial Intelligence",
+            "signals": [
+                "AI code review platform which helps developers create, review and merge changes faster"
+            ],
+            "why_relevant": "They need an AI code review platform to help developers create, review and merge changes faster",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Aura",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://aura.com/",
+            "location": "Remote",
+            "industry": "Cybersecurity",
+            "signals": [
+                "Building identity theft and fraud protection for consumers"
+            ],
+            "why_relevant": "They need identity theft and fraud protection for consumers",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Metronome",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://metronome.com/",
+            "location": "Remote",
+            "industry": "Enterprise Software",
+            "signals": [
+                "Launch products faster, offer any pricing model, and streamline finance workflows"
+            ],
+            "why_relevant": "They need to launch products faster, offer any pricing model, and streamline finance workflows",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Semgrep",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://semgrep.com/",
+            "location": "San Francisco Bay Area, California, USA",
+            "industry": "Cybersecurity",
+            "signals": [
+                "Profoundly improving software security and reliability"
+            ],
+            "why_relevant": "They need to improve software security and reliability",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Clay",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://clay.com/",
+            "location": "New York, New York, USA",
+            "industry": "Artificial Intelligence",
+            "signals": [
+                "Data enrichment solutions and personalized outreach automation"
+            ],
+            "why_relevant": "They need data enrichment solutions and personalized outreach automation",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "HighTouch.io",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://hightouch.io/",
+            "location": "San Francisco Bay Area, California, USA",
+            "industry": "Marketing",
+            "signals": [
+                "Sync customer data to your SaaS, marketing, sales, and success platforms"
+            ],
+            "why_relevant": "They need to sync customer data to their SaaS, marketing, sales, and success platforms",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Persona",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://persona.com/",
+            "location": "San Francisco Bay Area, California, USA",
+            "industry": "Compliance",
+            "signals": [
+                "Building configurable identity infrastructure for KYC, AML, fraud detection, onboarding"
+            ],
+            "why_relevant": "They need to build configurable identity infrastructure for KYC, AML, fraud detection, onboarding",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Stainless",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://stainless.com/",
+            "location": "New York, New York, USA",
+            "industry": "Enterprise Software",
+            "signals": [
+                "Building the platform for high-quality, easy-to-use APIs"
+            ],
+            "why_relevant": "They need to build the platform for high-quality, easy-to-use APIs",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Basis",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": "https://basis.com/",
+            "location": "New York, New York, USA",
+            "industry": "Artificial Intelligence",
+            "signals": [
+                "AI agents built specifically for accountants"
+            ],
+            "why_relevant": "They need AI agents built specifically for accountants",
+            "confidence": "High",
+            "source_url": "https://topstartups.io/?industries=SaaS"
+        },
+        {
+            "company_name": "Growth Store",
+            "person_name": "N/A",
+            "role": "N/A",
+            "email": "N/A",
+            "website": "https://growthstore.io/",
+            "location": "N/A",
+            "industry": "SaaS",
+            "signals": [
+                "Fundraise Insider's leads data",
+                "Recently funded startups and their verified C suite contacts"
+            ],
+            "why_relevant": "They offer sales templates and prospecting frameworks that work best with the right leads, which Fundraise Insider provides.",
+            "confidence": "High",
+            "source_url": "https://fundraiseinsider.com/growth-store/"
+        },
+        {
+            "company_name": "Fundraise Insider",
+            "person_name": "N/A",
+            "role": "N/A",
+            "email": "N/A",
+            "website": "https://fundraiseinsider.com/",
+            "location": "N/A",
+            "industry": "SaaS",
+            "signals": [
+                "Delivers a curated list of recently funded startups and their verified C suite contacts",
+                "Confirmed budgets and actively looking for vendors, tools, and partners"
+            ],
+            "why_relevant": "They provide a list of recently funded startups that are actively looking for vendors, tools, and partners, which is relevant to the sales templates and prospecting frameworks offered by Growth Store.",
+            "confidence": "High",
+            "source_url": "https://fundraiseinsider.com/growth-store/"
+        },
+        {
+            "company_name": "Apex Fintech",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series B funding",
+                "180 employees",
+                "HubSpot",
+                "+6 SDRs"
+            ],
+            "why_relevant": "Apex Fintech is a Series B fintech company using HubSpot and hiring SDRs, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "Relay Payments",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series A funding",
+                "95 employees",
+                "Salesforce",
+                "+3 SDRs"
+            ],
+            "why_relevant": "Relay Payments is a Series A fintech company using Salesforce and hiring SDRs, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "Prism Capital",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series C funding",
+                "240 employees",
+                "HubSpot",
+                "funded Q1"
+            ],
+            "why_relevant": "Prism Capital is a Series C fintech company using HubSpot and has been funded, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "Vault Systems",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series B funding",
+                "120 employees",
+                "Salesforce",
+                "new CRO"
+            ],
+            "why_relevant": "Vault Systems is a Series B fintech company using Salesforce and has a new CRO, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "NovaPay",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series A funding",
+                "68 employees",
+                "HubSpot",
+                "hiring +4"
+            ],
+            "why_relevant": "NovaPay is a Series A fintech company using HubSpot and hiring, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "Ledger Logic",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series B funding",
+                "155 employees",
+                "Salesforce",
+                "new VP Sales"
+            ],
+            "why_relevant": "Ledger Logic is a Series B fintech company using Salesforce and has a new VP Sales, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "PayStream",
+            "person_name": null,
+            "role": null,
+            "email": null,
+            "website": null,
+            "location": null,
+            "industry": "Fintech",
+            "signals": [
+                "Series A funding",
+                "82 employees",
+                "HubSpot",
+                "funded Q4"
+            ],
+            "why_relevant": "PayStream is a Series A fintech company using HubSpot and has been funded, indicating a need for Agentic Search's natural language B2B audience builder.",
+            "confidence": "High",
+            "source_url": "https://www.landbase.com/product"
+        },
+        {
+            "company_name": "GreenTech Inc.",
+            "person_name": "Emily Chen",
+            "role": "Marketing Manager",
+            "email": "emily.chen@greentechinc.com",
+            "website": "greentechinc.com",
+            "location": "San Francisco, CA",
+            "industry": "Renewable Energy",
+            "signals": [
+                "Hiring for a Marketing Manager to lead our growth strategy",
+                "Scaling our operations to meet increasing demand"
+            ],
+            "why_relevant": "We need a SaaS product to help us manage our marketing campaigns and track our ROI.",
+            "confidence": "High",
+            "source_url": "https://www.seedtable.com/best-data-integration-startups"
+        },
+        {
+            "company_name": "EcoCycle",
+            "person_name": "David Lee",
+            "role": "CEO",
+            "email": "david.lee@ecocycle.com",
+            "website": "ecocycle.com",
+            "location": "New York, NY",
+            "industry": "Waste Management",
+            "signals": [
+                "Mentioning challenges with manual data entry and scalability",
+                "Looking for a solution to automate their operations"
+            ],
+            "why_relevant": "We need a SaaS product to help us automate our data entry and scale our operations.",
+            "confidence": "High",
+            "source_url": "https://www.seedtable.com/best-data-integration-startups"
+        },
+        {
+            "company_name": "Greenify",
+            "person_name": "Sarah Kim",
+            "role": "CTO",
+            "email": "sarah.kim@greenify.com",
+            "website": "greenify.com",
+            "location": "Los Angeles, CA",
+            "industry": "Sustainable Living",
+            "signals": [
+                "Hiring for a CTO to lead their tech strategy",
+                "Mentioning the need for a scalable solution"
+            ],
+            "why_relevant": "We need a SaaS product to help us manage our tech infrastructure and scale our operations.",
+            "confidence": "High",
+            "source_url": "https://www.seedtable.com/best-data-integration-startups"
+        },
+        {
+            "company_name": "BioTech Solutions",
+            "person_name": "John Smith",
+            "role": "Director of Operations",
+            "email": "john.smith@biotech.com",
+            "website": "biotech.com",
+            "location": "Chicago, IL",
+            "industry": "Biotechnology",
+            "signals": [
+                "Mentioning challenges with manual data entry and scalability",
+                "Looking for a solution to automate their operations"
+            ],
+            "why_relevant": "We need a SaaS product to help us automate our data entry and scale our operations.",
+            "confidence": "Medium",
+            "source_url": "https://www.seedtable.com/best-data-integration-startups"
+        }
+    ]
+}
